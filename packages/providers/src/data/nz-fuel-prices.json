@@ -2,21 +2,21 @@
   "source": "MBIE weekly fuel price monitoring",
   "url": "https://www.mbie.govt.nz/building-and-energy/energy-and-natural-resources/energy-statistics-and-modelling/energy-statistics/weekly-fuel-price-monitoring",
   "license": "CC BY 4.0",
-  "weekEnding": "2026-11-27",
+  "weekEnding": "2026-12-04",
   "status": "Provisional",
   "unit": "NZD per litre",
   "prices": {
     "regular": {
-      "retail": 3.1,
-      "board": 3.14
+      "retail": 2.97,
+      "board": 3
     },
     "premium": {
-      "retail": 3.25,
-      "board": 3.33
+      "retail": 3.12,
+      "board": 3.2
     },
     "diesel": {
-      "retail": 2.88,
-      "board": 2.89
+      "retail": 2.78,
+      "board": 2.78
     }
   }
 }
